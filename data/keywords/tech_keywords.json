@@ -1,0 +1,58 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "c",
+    "ruby", "php", "swift", "kotlin", "go", "rust", "scala",
+    "r", "matlab", "perl", "shell", "bash", "sql"
+  ],
+  "web_technologies": [
+    "html", "css", "react", "angular", "vue", "node.js", "express",
+    "django", "flask", "spring", "asp.net", "jquery", "bootstrap",
+    "tailwind", "webpack", "next.js", "nuxt.js", "graphql", "rest api"
+  ],
+  "databases": [
+    "mysql", "postgresql", "mongodb", "oracle", "sql server",
+    "redis", "cassandra", "dynamodb", "firebase", "sqlite",
+    "elasticsearch", "neo4j", "mariadb", "couchdb"
+  ],
+  "cloud_devops": [
+    "aws", "azure", "gcp", "google cloud", "docker", "kubernetes",
+    "jenkins", "gitlab", "github actions", "terraform", "ansible",
+    "ci/cd", "devops", "microservices", "serverless", "lambda"
+  ],
+  "data_science_ml": [
+    "machine learning", "deep learning", "neural networks", "nlp",
+    "computer vision", "tensorflow", "pytorch", "keras", "scikit-learn",
+    "pandas", "numpy", "data analysis", "statistics", "big data",
+    "spark", "hadoop", "tableau", "power bi", "data visualization"
+  ],
+  "mobile_development": [
+    "android", "ios", "react native", "flutter", "xamarin",
+    "swift", "kotlin", "mobile app", "app development"
+  ],
+  "software_engineering": [
+    "agile", "scrum", "kanban", "git", "github", "version control",
+    "oop", "design patterns", "data structures", "algorithms",
+    "testing", "unit testing", "integration testing", "tdd",
+    "software architecture", "system design", "api development"
+  ],
+  "cybersecurity": [
+    "security", "cybersecurity", "penetration testing", "encryption",
+    "authentication", "authorization", "firewall", "vulnerability",
+    "compliance", "gdpr", "iso 27001", "network security"
+  ],
+  "business_tools": [
+    "excel", "powerpoint", "word", "google sheets", "salesforce",
+    "crm", "erp", "sap", "jira", "confluence", "slack", "trello",
+    "asana", "microsoft office", "google workspace"
+  ],
+  "soft_skills": [
+    "leadership", "communication", "teamwork", "problem solving",
+    "critical thinking", "project management", "time management",
+    "collaboration", "presentation", "analytical", "creative"
+  ],
+  "certifications": [
+    "aws certified", "azure certified", "google cloud certified",
+    "pmp", "cissp", "ceh", "comptia", "scrum master", "six sigma",
+    "itil", "certified", "certification"
+  ]
+}

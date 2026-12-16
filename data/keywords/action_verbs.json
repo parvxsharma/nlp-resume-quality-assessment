@@ -1,0 +1,52 @@
+{
+  "leadership": [
+    "led", "managed", "directed", "supervised", "coordinated", "oversaw",
+    "spearheaded", "headed", "orchestrated", "championed", "guided",
+    "mentored", "trained", "coached", "delegated", "motivated"
+  ],
+  "achievement": [
+    "achieved", "accomplished", "attained", "surpassed", "exceeded",
+    "delivered", "completed", "finished", "realized", "succeeded",
+    "won", "earned", "secured", "obtained", "gained"
+  ],
+  "improvement": [
+    "improved", "enhanced", "optimized", "upgraded", "refined",
+    "streamlined", "modernized", "transformed", "revitalized",
+    "strengthened", "boosted", "increased", "maximized", "elevated"
+  ],
+  "creation": [
+    "created", "developed", "designed", "built", "established",
+    "launched", "introduced", "initiated", "founded", "pioneered",
+    "invented", "generated", "produced", "constructed", "formulated"
+  ],
+  "analysis": [
+    "analyzed", "evaluated", "assessed", "examined", "investigated",
+    "researched", "studied", "reviewed", "audited", "measured",
+    "calculated", "quantified", "identified", "diagnosed", "surveyed"
+  ],
+  "communication": [
+    "presented", "communicated", "reported", "documented", "articulated",
+    "conveyed", "briefed", "published", "wrote", "authored",
+    "collaborated", "negotiated", "persuaded", "advocated", "promoted"
+  ],
+  "problem_solving": [
+    "solved", "resolved", "fixed", "troubleshot", "debugged",
+    "addressed", "remedied", "corrected", "repaired", "mitigated",
+    "overcame", "eliminated", "prevented", "reduced", "minimized"
+  ],
+  "technical": [
+    "programmed", "coded", "engineered", "automated", "configured",
+    "implemented", "deployed", "integrated", "maintained", "administered",
+    "tested", "debugged", "architected", "migrated", "scaled"
+  ],
+  "organization": [
+    "organized", "planned", "scheduled", "arranged", "prepared",
+    "structured", "systematized", "categorized", "prioritized",
+    "allocated", "coordinated", "facilitated", "expedited", "processed"
+  ],
+  "growth": [
+    "expanded", "grew", "increased", "doubled", "tripled",
+    "multiplied", "scaled", "broadened", "extended", "amplified",
+    "accelerated", "advanced", "progressed", "developed", "cultivated"
+  ]
+}
